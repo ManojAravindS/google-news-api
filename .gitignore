@@ -1,0 +1,5 @@
+node_modules/
+.env
+.google-news-cli.json
+.DS_Store
+*.log
